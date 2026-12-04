@@ -32,10 +32,6 @@ To write a program for mean, variance and cross correlation in SCILAB and verify
 * Verify the generated results.
 
 # CODE
-clear;
-clc;
-
-// MEAN VALUE
 
 function X=f(x)
     z=2*(1-x)^2;  // Marginal Probability Density Function
